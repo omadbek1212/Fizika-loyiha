@@ -1,0 +1,2 @@
+# Fizika-loyiha
+Toqnashishlar simulyatsiyasi
